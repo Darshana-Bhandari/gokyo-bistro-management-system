@@ -1,157 +1,178 @@
-# 🍽️ Gokyo Bistro Restaurant Management System
+# Gokyo Bistro Restaurant Management System
 
-## 📖 Overview
+## Overview
 
-The Gokyo Bistro Restaurant Management System (RMS) is a web-based platform designed to improve restaurant operations and customer experience. The system allows customers to reserve tables, order food, make payments, provide feedback, and manage reservations online. It also provides administrators with tools for menu management, sales reporting, promotions, and revenue forecasting.
+The Gokyo Bistro Restaurant Management System (RMS) is a web-based platform designed to improve restaurant operations and enhance customer experience. The system allows customers to reserve tables, order food, make payments, provide feedback, and manage reservations online. It also provides administrators with tools for menu management, sales reporting, promotions, and revenue forecasting.
 
-This project was developed as part of the **CS5002NT Software Engineering** coursework and demonstrates the application of software engineering principles, UML modeling, system analysis, and system design.
+This project was developed as part of the **CS5002NT Software Engineering** coursework and demonstrates the application of software engineering principles, UML modelling, system analysis, and system design.
 
 ---
 
-## ✨ Features
+## Features
 
 ### Customer Features
-- User Registration and Login
-- Table Reservation
-- Real-Time Availability Checking
-- Food Ordering System
-- Dine-In and Delivery Options
-- Beverage Package Selection
-- Online Payment Processing
-- Reservation Cancellation
-- Customer Feedback and Ratings
-- Invoice Generation
+
+* User Registration and Login
+* Table Reservation
+* Real-Time Availability Checking
+* Food Ordering System
+* Dine-In and Delivery Options
+* Beverage Package Selection
+* Online Payment Processing
+* Reservation Cancellation
+* Customer Feedback and Ratings
+* Invoice Generation
 
 ### Admin Features
-- Menu Management
-- Reservation Monitoring
-- Sales Report Generation
-- Revenue Forecasting
-- Promotions and Voucher Management
-- Customer Feedback Management
-- Financial Reporting Dashboard
+
+* Menu Management
+* Reservation Monitoring
+* Sales Report Generation
+* Revenue Forecasting
+* Promotions and Voucher Management
+* Customer Feedback Management
+* Financial Reporting Dashboard
 
 ---
 
-## 👥 User Roles
+## User Roles
 
 ### Visitor
-- Browse menu
-- Check table availability
-- Make basic reservations
+
+* Browse menu
+* Check table availability
+* Make basic reservations
 
 ### Member
-- Place food orders
-- Reserve tables
-- Make payments
-- Cancel reservations
-- Submit feedback and ratings
+
+* Place food orders
+* Reserve tables
+* Make payments
+* Cancel reservations
+* Submit feedback and ratings
 
 ### Admin
-- Manage menu items
-- Generate reports
-- Create promotions and offers
-- Monitor reservations and payments
+
+* Manage menu items
+* Generate reports
+* Create promotions and offers
+* Monitor reservations and payments
 
 ---
 
-## 🏗️ System Architecture
+## System Architecture
 
-The system follows a **Three-Tier Architecture** based on the **MVC (Model-View-Controller)** design pattern.
+The system follows a **Three-Tier Architecture** based on the **Model-View-Controller (MVC)** design pattern.
 
 ### Presentation Layer
-- React.js
-- React Native
+
+* React.js
+* React Native
 
 ### Business Logic Layer
-- Node.js
-- Express.js
+
+* Node.js
+* Express.js
 
 ### Data Layer
-- PostgreSQL
-- Redis
+
+* PostgreSQL
+* Redis
 
 ---
 
-## 🛠️ Technology Stack
+## Technology Stack
 
 ### Frontend
-- React.js
-- React Native
-- HTML5
-- CSS3
-- JavaScript
+
+* React.js
+* React Native
+* HTML5
+* CSS3
+* JavaScript
 
 ### Backend
-- Node.js
-- Express.js
+
+* Node.js
+* Express.js
 
 ### Database
-- PostgreSQL
-- Redis
+
+* PostgreSQL
+* Redis
 
 ### Payment Integration
-- eSewa API
-- Khalti API
+
+* eSewa API
+* Khalti API
 
 ### Development Tools
-- Git
-- GitHub
-- VS Code
-- Docker
-- Postman
+
+* Git
+* GitHub
+* Visual Studio Code
+* Docker
+* Postman
 
 ---
 
-## 📊 UML Diagrams
+## UML Diagrams
 
 The project includes the following UML diagrams:
 
-- Use Case Diagram
-- Sequence Diagram
-- Activity Diagram
-- Class Diagram
+* Use Case Diagram
+* Sequence Diagram
+* Activity Diagram
+* Class Diagram
 
 ---
 
-## 🎯 Design Patterns Used
+## Design Patterns Used
 
 ### Model-View-Controller (MVC)
-Separates application logic, user interface, and data handling for better maintainability.
+
+Separates application logic, user interface, and data handling for improved maintainability and scalability.
 
 ### Observer Pattern
+
 Used for notifications such as reservation confirmations and status updates.
 
 ### Strategy Pattern
-Used for handling multiple payment methods including eSewa, Khalti, and Cash payments.
+
+Used for handling multiple payment methods, including eSewa, Khalti, and Cash payments.
 
 ---
 
-## 🧪 Testing Strategy
+## Testing Strategy
 
 The system follows a comprehensive testing approach:
 
 ### Unit Testing
+
 Testing individual modules such as Login, Booking, Payment, and Rating.
 
 ### Integration Testing
+
 Testing communication between multiple modules.
 
 ### System Testing
-Testing the complete system functionality.
+
+Testing complete system functionality and performance.
 
 ### User Acceptance Testing (UAT)
-Testing by restaurant staff and administrators.
+
+Testing by restaurant staff and administrators to validate business requirements.
 
 ### Testing Tools
-- Jest
-- Cypress
-- Postman
-- Apache JMeter
+
+* Jest
+* Cypress
+* Postman
+* Apache JMeter
 
 ---
 
-## 📂 Proposed Project Structure
+## Project Structure
 
 ```text
 gokyo-bistro-rms/
@@ -183,18 +204,18 @@ gokyo-bistro-rms/
 
 ---
 
-## 🚀 Future Enhancements
+## Future Enhancements
 
-- Loyalty Reward Program
-- AI-Based Food Recommendations
-- Mobile Application Support
-- Real-Time Notifications
-- Advanced Analytics Dashboard
-- Multi-Branch Restaurant Management
+* Loyalty Reward Program
+* AI-Based Food Recommendations
+* Mobile Application Support
+* Real-Time Notifications
+* Advanced Analytics Dashboard
+* Multi-Branch Restaurant Management
 
 ---
 
-## 📚 Academic Information
+## Academic Information
 
 **Module:** CS5002NT Software Engineering
 
@@ -206,10 +227,6 @@ gokyo-bistro-rms/
 
 ---
 
-## 📄 License
+## License
 
 This project was developed for academic and educational purposes only.
-
----
-
-### ⭐ If you like this project, please consider giving it a star on GitHub.
